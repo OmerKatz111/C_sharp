@@ -1,0 +1,14 @@
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_02\bin\Debug\Ex01_02.exe.config
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_02\bin\Debug\Ex01_02.exe
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_02\bin\Debug\Ex01_02.pdb
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_02\obj\Debug\Ex01_02.csproj.AssemblyReference.cache
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_02\obj\Debug\Ex01_02.csproj.CoreCompileInputs.cache
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_02\obj\Debug\Ex01_02.exe
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_02\obj\Debug\Ex01_02.pdb
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_02\bin\Debug\Ex01_02.exe.config
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_02\bin\Debug\Ex01_02.exe
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_02\bin\Debug\Ex01_02.pdb
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_02\obj\Debug\Ex01_02.csproj.AssemblyReference.cache
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_02\obj\Debug\Ex01_02.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_02\obj\Debug\Ex01_02.exe
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_02\obj\Debug\Ex01_02.pdb

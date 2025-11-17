@@ -1,0 +1,22 @@
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_03.exe.config
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_03.exe
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_03.pdb
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_02.exe
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_02.pdb
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_02.exe.config
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\obj\Debug\Ex01_03.csproj.AssemblyReference.cache
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\obj\Debug\Ex01_03.csproj.CoreCompileInputs.cache
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\obj\Debug\Ex01_03.csproj.Up2Date
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\obj\Debug\Ex01_03.exe
+C:\Users\adili\source\repos\Ex01 Adi 322493107 Omer 207636028\Ex01_03\obj\Debug\Ex01_03.pdb
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_03.exe.config
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_03.exe
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_03.pdb
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_02.exe
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_02.pdb
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\bin\Debug\Ex01_02.exe.config
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\obj\Debug\Ex01_03.csproj.AssemblyReference.cache
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\obj\Debug\Ex01_03.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\obj\Debug\Ex01_03.csproj.Up2Date
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\obj\Debug\Ex01_03.exe
+C:\Users\User\OneDrive - Reichman University\Desktop\c#\Ex01 Adi 322493107 Omer 207636028\Ex01_03\obj\Debug\Ex01_03.pdb
